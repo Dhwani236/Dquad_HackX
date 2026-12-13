@@ -43,6 +43,18 @@ The output is a processed image where **defect regions are automatically highlig
 6. Classification (defect type prediction – optional)  
 7. Result Visualization & Reporting  
 
+### Team member contribution - Dev Radia
+
+Contributed across the full pipeline alongside the team, from preprocessing through defect detection and result visualization.
+
+- Preprocessing: grayscale conversion and denoising of wafer images
+- Segmentation: thresholding to separate defect regions from the polished surface
+- Edge detection and morphological refinement to isolate microcracks and dents
+- Feature extraction from detected regions (edge density, shape, texture)
+- Testing the pipeline on sample images and tuning parameters
+- Result visualization: highlighted defect overlays and the basic report
+
+**Tools used:** Python, OpenCV, scikit-image, NumPy, Matplotlib, Jupyter Notebook
 ## 🧰 Installation Steps
 
 1. **Clone the Repository**
